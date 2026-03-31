@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social so Sick ไม่เปรียบ ไม่ป่วย</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&family=Prompt:wght@300;500;700&family=Kanit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">🌿 Social so Sick</div>
+        <div class="nav-links">
+            <button class="nav-btn active" onclick="showPage('home')">🏠 หน้าหลัก</button>
+            <button class="nav-btn" onclick="showPage('about')">💚 เกี่ยวกับเรา</button>
+            <button class="nav-btn" onclick="showPage('contact')">📱 ติดต่อเรา</button>
+        </div>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">☰</button>
+    </nav>
+
+    
+    <div class="mobile-menu hidden" id="mobile-menu">
+        <button class="nav-btn" onclick="showPage('home'); toggleMenu()">🏠 หน้าหลัก</button>
+        <button class="nav-btn" onclick="showPage('about'); toggleMenu()">💚 เกี่ยวกับเรา</button>
+        <button class="nav-btn" onclick="showPage('contact'); toggleMenu()">📱 ติดต่อเรา</button>
+    </div>
+
+    <div id="page-home" class="page active">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Social so Sick</h1>
+                <h2>ไม่เปรียบ ไม่ป่วย</h2>
+                <p>แคมเปญ "Social so Sick ไม่เปรียบ ไม่ป่วย" จัดทำขึ้นภายใต้แนวคิดมิติความเป็นมนุษย์(Human Dimension) เพื่อมุ่งเน้นการแก้ไขปัญหาความวิตกกังวลจากการเสพโซเชียลมีเดียในยุคปัจจุบัน</p>
+                    <span class="badge">🌱 ช่วยเหลือกัน</span>
+                    <span class="badge">💚 สุขภาพใจมาก่อน</span>
+                    <span class="badge">✨ ภูมิใจในตัวเอง</span>
+                </div>
+        
+            <div class="hero-deco">🌿</div>
+        </header>
+
+        <section class="submission-area">
+            <div class="section-label"> เขียนระบาย</div>
+            <form id="note-form">
+                <textarea id="note-text" placeholder="เล่าความภูมิใจหรือบอกความภูมิใจ" required maxlength="150"></textarea>
+                <div class="char-count"><span id="char-num">0</span>/150</div>
+                <div class="form-controls">
+                    <div class="color-picker">
+                        <label>เลือกสีกระดาษ:</label>
+                        <div class="color-options">
+                            <label class="color-opt"><input type="radio" name="color" value="green" checked><span class="dot green" title="เขียว"></span></label>
+                            <label class="color-opt"><input type="radio" name="color" value="yellow"><span class="dot yellow" title="เหลือง"></span></label>
+                            <label class="color-opt"><input type="radio" name="color" value="orange"><span class="dot orange-dot" title="ส้ม"></span></label>
+                            <label class="color-opt"><input type="radio" name="color" value="red"><span class="dot red-dot" title="แดง"></span></label>
+                        </div>
+                    </div>
+                <button type="submit" class="submit-btn">แปะข้อความ</button>
+            </div>
+            </form>
+        </section>
+
+        <section id="wall-of-pride" class="wall"></section>
+
+        <footer>
+            <button id="admin-btn" class="admin-link">Admin Dashboard</button>
+            <p class="footer-text">© Social so Sick | ไม่เปรียบ ไม่ป่วย 🌿</p>
+        </footer>
+    </div>
+
+    <div id="page-about" class="page hidden">
+        <div class="page-wrapper">
+            <div class="page-hero about-hero">
+                <div class="page-hero-icon">💚</div>
+                <h1>เกี่ยวกับเรา</h1>
+                <p>รู้จัก Social so Sick ให้มากขึ้น</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card card-anim">
+                    <div class="about-icon">🌱</div>
+                    <h3>วัตถุประสงค์</h3>
+                    <p>เป้าหมายสูงสุด คือ การสร้างภูมิคุ้มกันทางใจ เพื่อเปลี่ยนการใช้โซเชียลมีเดียจากการเป็น "สนามแห่งการแข่งขัน" ให้กลับมาเป็นเพียง "พื้นที่แห่งการสื่อสาร"</p>
+                    <p1>หยุด "เปรียบ" เพื่อรักษาใจให้ไม่ "ป่วย" </p1>
+                </div>
+                <div class="about-card card-anim" style="animation-delay: 0.1s">
+                    <div class="about-icon">🎯</div>
+                    <h3>กลุ่มเป้าหมาย</h3>
+                    <p>นักศึกษาและบุคลากร ภายในมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี ที่เคยมีประสบการณ์การเปรียบเทียบตนเองกับบุคคลอื่นในโซเชียลมีเดีย</p>
+                </div>
+                <div class="about-card card-anim" style="animation-delay: 0.2s">
+                    <div class="about-icon">🏢</div>
+                    <h3>แผนการลงพื้นที่เก็บข้อมูล</h3>
+                    <p>วางแผนเตรียมการระหว่างสมาชิก</p>
+                    <p>สำรวจพื้นที่ก่อนการลงพื้นที่สัมภาษณ์ ลงพื้นที่เก็บข้อมูลจริงเริ่ม วันที่ 9 มีนาคม 2569 และ แจกแบบสอบถามให้นักศึกษาและบุคลากรภายในมหาวิทยาลัย </p>
+                </div>
+                <div class="about-card card-anim" style="animation-delay: 0.3s">
+                    <div class="about-icon">🤝</div>
+                    <h3>Strategy (การเผยแพร่)</h3>
+                    <p>ออนไลน์: เปิดเพจ/โพสต์คลิปวิดีโอ โปรโมทแคมเปญผ่านไอจี</p>
+                    <p>ออนไซต์ : ติดแปะ/แจก โปสเตอร์แคมเปญเพื่อโปรโมท</p>
+                    <p>การกระตุ้นในความสนใจการมีส่วนร่วม: มีการแจกของรางวัลหรือของที่ระลึกจากการเข้าร่วมกิจกรรมเพื่อดึงดูดความสนใจในการร่วมกิจกรรม</p>
+                </div>
+            </div>
+
+            <div class="mission-banner">
+                <h2>"ไม่เปรียบ ไม่ป่วย"</h2>
+                <p>เพราะทุกคนมีเส้นทางชีวิตเป็นของตัวเอง ไม่จำเป็นต้องแข่งกับใคร<br>แค่เดินต่อไปในแบบของตัวเอง ก็เพียงพอแล้ว 🌿</p>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat-box">
+                    <span class="stat-num" data-target="-">0</span>
+                    <span class="stat-label">ความภูมิใจที่ถูกแปะ</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-num" data-target="4">0</span>
+                    <span class="stat-label">สีกระดาษ Post-it</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-num" data-target="100">0</span>
+                    <span class="stat-label">% ฟรี ไม่มีค่าใช้จ่าย</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PAGE: CONTACT ===== -->
+    <div id="page-contact" class="page hidden">
+        <div class="page-wrapper">
+            <div class="page-hero contact-hero">
+                <div class="page-hero-icon">📱</div>
+                <h1>ติดต่อเรา</h1>
+                <p>พบเราได้บนโซเชียลมีเดียได้ที่</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Instagram Card -->
+                <a href="https://www.instagram.com/socialxsick?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-card ig-card card-anim">
+                    <div class="social-bg-deco"></div>
+                    <div class="social-icon-wrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                    <div class="social-info">
+                        <h3>Instagram</h3>
+                        <p class="social-handle">@socialsosick</p>
+                        <p class="social-desc">ติดตามเราเพื่อรับเนื้อหาเกี่ยวกับสุขภาพจิต และแรงบันดาลใจทุกวัน 💚</p>
+                    </div>
+                    <div class="social-arrow">→</div>
+                </a>
+
+                <!-- TikTok Card -->
+                <a href="https://www.tiktok.com/@gangcmm68" target="_blank" class="social-card tt-card card-anim" style="animation-delay: 0.15s">
+                    <div class="social-bg-deco"></div>
+                    <div class="social-icon-wrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
+                            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.52V6.74a4.86 4.86 0 01-1.02-.05z"/>
+                        </svg>
+                    </div>
+                    <div class="social-info">
+                        <h3>TikTok</h3>
+                        <p class="social-handle">@socialsosick</p>
+                        <p class="social-desc">ดูวิดีโอสั้นๆ เกี่ยวกับการดูแลสุขภาพจิต เคล็ดลับ และเรื่องราวจากชุมชนของเรา 🎵</p>
+                    </div>
+                    <div class="social-arrow">→</div>
+                </a>
+            </div>
+
+            <!-- Message Box -->
+            <div class="contact-message-box card-anim" style="animation-delay: 0.3s">
+                <div class="msg-icon">💌</div>
+                <h3>มีอะไรอยากบอกพวกเรามั้ย</h3>
+                <p>ส่งข้อความหาเราได้เลยผ่านทาง DM บน Instagram หรือ TikTok เราพร้อมรับฟังทุกคน 💚</p>
+                <div class="contact-quick-btns">
+                    <a href="https://www.instagram.com/socialxsick?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="quick-btn ig-btn">
+                        DM บน Instagram
+                    </a>
+                    <a href="https://www.tiktok.com/@gangcmm68" target="_blank" class="quick-btn tt-btn">
+                        DM บน TikTok
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-note">
+                <p>🌿 เราเชื่อว่าทุกคำพูดมีพลัง ทั้งในโลกออนไลน์และโลกจริง<br>มาสร้างพื้นที่ที่ดีงามด้วยกันนะคะ/ครับ</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Modal -->
+    <div id="admin-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="close-admin">&times;</span>
+            <h2>ระบบหลังบ้าน (Admin)</h2>
+            <table id="admin-table">
+                <thead>
+                    <tr>
+                        <th>วันที่ / เวลา</th>
+                        <th>ข้อความ</th>
+                        <th>สีกระดาษ</th>
+                        <th>จัดการ</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-table-body"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
